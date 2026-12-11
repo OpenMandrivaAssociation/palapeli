@@ -48,6 +48,7 @@ your disk immediately.
 %{_iconsdir}/hicolor/*/*/*palapeli*
 %{_datadir}/mime/packages/palapeli-mimetypes.xml
 %{_datadir}/knotifications6/palapeli.notifyrc
+%{_datadir}/config.kcfg/palapeli.kcfg
 %{_libdir}/qt6/plugins/palapelislicers/palapeli_goldbergslicer.so
 %{_libdir}/qt6/plugins/palapelislicers/palapeli_jigsawslicer.so
 %{_libdir}/qt6/plugins/palapelislicers/palapeli_rectslicer.so
